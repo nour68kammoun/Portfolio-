@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil | Portfolio de Nour Allah Kammoun</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== En-tête : titre du site et menu ===== -->
+    <header>
+        <p class="logo"><span class="mono">NK</span> Nour Allah Kammoun</p>
+
+        <!-- Bouton visible seulement sur tablette et téléphone -->
+        <button type="button" id="bouton-menu">Menu ≡</button>
+
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html" class="actif">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="experiences.html">Expériences</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ===== Présentation : trois colonnes ===== -->
+        <section class="hero">
+            <div class="colonnes">
+
+                <!-- Colonne gauche : titre et biographie -->
+                <div class="gauche">
+                    <h1>Étudiante ingénieure<br>en génie informatique</h1>
+                    <p class="intro">Diplômée d'une licence nationale en Informatique de Gestion,
+                        spécialité Business Intelligence.</p>
+                    <div class="cta">
+                        <a href="projets.html">Voir mes projets →</a>
+                    </div>
+                </div>
+
+                <!-- Colonne centrale : avatar -->
+                <div class="centre">
+                    <div class="avatar">
+                        <img src="images/profil/nour.png" alt="Photo de Nour Allah Kammoun">
+                    </div>
+                </div>
+
+                <!-- Colonne droite : contact, chiffres et réseaux -->
+                <div class="droite">
+                    <p><a href="contact.html">Me contacter →</a></p>
+
+                    <div class="stats">
+                        <div>
+                            <p class="chiffre">2</p>
+                            <p class="label">STAGES</p>
+                        </div>
+                        <div>
+                            <p class="chiffre">6</p>
+                            <p class="label">CERTIFICATIONS</p>
+                        </div>
+                    </div>
+
+                    <div class="reseaux">
+                        <a class="reseau" href="https://www.linkedin.com/in/nour-kammoun-a017a82b6" target="_blank">LinkedIn</a>
+                        <a class="reseau" href="https://github.com/nour68kammoun" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bas">
+                <p class="label">NOUR KAMMOUN / PORTFOLIO</p>
+                <!-- Lien vers une ancre de la même page -->
+                <p class="label"><a href="#parcours">DÉCOUVRIR ↓</a></p>
+            </div>
+        </section>
+
+        <!-- ===== Parcours et objectifs ===== -->
+        <section class="suite" id="parcours">
+            <h2>Mon parcours &amp; mes objectifs</h2>
+
+            <div class="cartes">
+                <article class="carte">
+                    <h3>Formation</h3>
+                    <p>Baccalauréat Économie et Gestion, licence en Business Intelligence,
+                        puis cycle ingénieur en génie informatique à l'IIT.</p>
+                </article>
+
+                <article class="carte">
+                    <h3>Expérience</h3>
+                    <p>Stage d'été et PFE chez Djagora Foundation.</p>
+                </article>
+
+                <article class="carte">
+                    <h3>Objectifs</h3>
+                    <p>Développer mes compétences en informatique, en Data Science
+                        et en intelligence artificielle.</p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p class="label">© 2026 NOUR ALLAH KAMMOUN</p>
+    </footer>
+
+    <!-- Le script est placé à la fin : les éléments existent déjà -->
+    <script src="js/script.js"></script>
+</body>
+</html>

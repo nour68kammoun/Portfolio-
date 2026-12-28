@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz | Portfolio de Nour Allah Kammoun</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== En-tête : titre du site et menu ===== -->
+    <header>
+        <p class="logo"><span class="mono">NK</span> Nour Allah Kammoun</p>
+
+        <!-- Bouton visible seulement sur tablette et téléphone -->
+        <button type="button" id="bouton-menu">Menu ≡</button>
+
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="experiences.html">Expériences</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html" class="actif">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page">
+
+        <section>
+            <h1>Quiz sur mon parcours.</h1>
+            <p class="intro">11 questions sur mon parcours.</p>
+
+            <form id="quiz">
+                <article class="carte question">
+                    <h3>1. Dans quelle ville se trouve l'ISGIS ?</h3>
+                    <p><input type="radio" name="q1" id="q1-1" value="Tunis">
+                        <label for="q1-1">Tunis</label></p>
+                    <p><input type="radio" name="q1" id="q1-2" value="Sfax">
+                        <label for="q1-2">Sfax</label></p>
+                    <p><input type="radio" name="q1" id="q1-3" value="Sousse">
+                        <label for="q1-3">Sousse</label></p>
+                    <p><input type="radio" name="q1" id="q1-4" value="Monastir">
+                        <label for="q1-4">Monastir</label></p>
+                    <p id="correction1"></p>
+                </article>
+                <article class="carte question">
+                    <h3>2. En quelle année ai-je commencé ma licence ?</h3>
+                    <p><input type="radio" name="q2" id="q2-1" value="2021">
+                        <label for="q2-1">2021</label></p>
+                    <p><input type="radio" name="q2" id="q2-2" value="2022">
+                        <label for="q2-2">2022</label></p>
+                    <p><input type="radio" name="q2" id="q2-3" value="2023">
+                        <label for="q2-3">2023</label></p>
+                    <p id="correction2"></p>
+                </article>
+                <article class="carte question">
+                    <h3>3. Quel lycée ai-je fréquenté ?</h3>
+                    <p><input type="radio" name="q3" id="q3-1" value="Lycée Fadhel Ben Achour">
+                        <label for="q3-1">Lycée Fadhel Ben Achour</label></p>
+                    <p><input type="radio" name="q3" id="q3-2" value="Lycée Habib Bourguiba">
+                        <label for="q3-2">Lycée Habib Bourguiba</label></p>
+                    <p><input type="radio" name="q3" id="q3-3" value="Lycée 15 Novembre">
+                        <label for="q3-3">Lycée 15 Novembre</label></p>
+                    <p><input type="radio" name="q3" id="q3-4" value="Lycée Hédi Chaker">
+                        <label for="q3-4">Lycée Hédi Chaker</label></p>
+                    <p id="correction3"></p>
+                </article>
+                <article class="carte question">
+                    <h3>4. Quelle est ma spécialité universitaire ?</h3>
+                    <p><input type="radio" name="q4" id="q4-1" value="Big Data">
+                        <label for="q4-1">Big Data</label></p>
+                    <p><input type="radio" name="q4" id="q4-2" value="Business Intelligence">
+                        <label for="q4-2">Business Intelligence</label></p>
+                    <p><input type="radio" name="q4" id="q4-3" value="Réseaux informatiques">
+                        <label for="q4-3">Réseaux informatiques</label></p>
+                    <p id="correction4"></p>
+                </article>
+                <article class="carte question">
+                    <h3>5. Dans quelle fondation ai-je effectué mon PFE ?</h3>
+                    <p><input type="radio" name="q5" id="q5-1" value="Fondation Orange">
+                        <label for="q5-1">Fondation Orange</label></p>
+                    <p><input type="radio" name="q5" id="q5-2" value="Centre de recherche">
+                        <label for="q5-2">Centre de recherche</label></p>
+                    <p><input type="radio" name="q5" id="q5-3" value="Djagora Foundation">
+                        <label for="q5-3">Djagora Foundation</label></p>
+                    <p id="correction5"></p>
+                </article>
+                <article class="carte question">
+                    <h3>6. Quel est le sujet principal de mon projet de fin d'études ?</h3>
+                    <p><input type="radio" name="q6" id="q6-1" value="La gestion bancaire">
+                        <label for="q6-1">La gestion bancaire</label></p>
+                    <p><input type="radio" name="q6" id="q6-2" value="L'adéquation formation–emploi">
+                        <label for="q6-2">L'adéquation formation–emploi</label></p>
+                    <p><input type="radio" name="q6" id="q6-3" value="Le commerce électronique">
+                        <label for="q6-3">Le commerce électronique</label></p>
+                    <p id="correction6"></p>
+                </article>
+                <article class="carte question">
+                    <h3>7. Dans quel département ai-je effectué mon stage d'été ?</h3>
+                    <p><input type="radio" name="q7" id="q7-1" value="Marketing">
+                        <label for="q7-1">Marketing</label></p>
+                    <p><input type="radio" name="q7" id="q7-2" value="Comptabilité">
+                        <label for="q7-2">Comptabilité</label></p>
+                    <p><input type="radio" name="q7" id="q7-3" value="Informatique">
+                        <label for="q7-3">Informatique</label></p>
+                    <p><input type="radio" name="q7" id="q7-4" value="Ressources humaines">
+                        <label for="q7-4">Ressources humaines</label></p>
+                    <p id="correction7"></p>
+                </article>
+                <article class="carte question">
+                    <h3>8. Dans quel club ai-je fait partie du département communication et digital ?</h3>
+                    <p><input type="radio" name="q8" id="q8-1" value="Club Ambassadeurs SOS Villages d'Enfants">
+                        <label for="q8-1">Club Ambassadeurs SOS Villages d'Enfants</label></p>
+                    <p><input type="radio" name="q8" id="q8-2" value="Club IDER">
+                        <label for="q8-2">Club IDER</label></p>
+                    <p><input type="radio" name="q8" id="q8-3" value="Club Microsoft Tech">
+                        <label for="q8-3">Club Microsoft Tech</label></p>
+                    <p><input type="radio" name="q8" id="q8-4" value="Club de musique">
+                        <label for="q8-4">Club de musique</label></p>
+                    <p id="correction8"></p>
+                </article>
+                <article class="carte question">
+                    <h3>9. Quelle est ma langue maternelle ?</h3>
+                    <p><input type="radio" name="q9" id="q9-1" value="Français">
+                        <label for="q9-1">Français</label></p>
+                    <p><input type="radio" name="q9" id="q9-2" value="Arabe">
+                        <label for="q9-2">Arabe</label></p>
+                    <p><input type="radio" name="q9" id="q9-3" value="Anglais">
+                        <label for="q9-3">Anglais</label></p>
+                    <p><input type="radio" name="q9" id="q9-4" value="Italien">
+                        <label for="q9-4">Italien</label></p>
+                    <p id="correction9"></p>
+                </article>
+                <article class="carte question">
+                    <h3>10. Dans quel pays ai-je effectué mes études mentionnées dans le CV ?</h3>
+                    <p><input type="radio" name="q10" id="q10-1" value="France">
+                        <label for="q10-1">France</label></p>
+                    <p><input type="radio" name="q10" id="q10-2" value="Tunisie">
+                        <label for="q10-2">Tunisie</label></p>
+                    <p><input type="radio" name="q10" id="q10-3" value="Allemagne">
+                        <label for="q10-3">Allemagne</label></p>
+                    <p id="correction10"></p>
+                </article>
+
+                <article class="carte question">
+                    <h3>11. Dans quel club ai-je été membre active à l'ISGIS ?</h3>
+                    <p class="label">PLUSIEURS RÉPONSES POSSIBLES</p>
+                    <p><input type="checkbox" name="q11" id="q11-1" value="Club Ambassadeurs SOS Villages d'Enfants">
+                        <label for="q11-1">Club Ambassadeurs SOS Villages d'Enfants</label></p>
+                    <p><input type="checkbox" name="q11" id="q11-2" value="Club IDER">
+                        <label for="q11-2">Club IDER</label></p>
+                    <p><input type="checkbox" name="q11" id="q11-3" value="Club Microsoft Tech">
+                        <label for="q11-3">Club Microsoft Tech</label></p>
+                    <p><input type="checkbox" name="q11" id="q11-4" value="Club de musique">
+                        <label for="q11-4">Club de musique</label></p>
+                    <p id="correction11"></p>
+                </article>
+
+                <p id="score"></p>
+
+                <div class="actions">
+                    <input type="button" id="valider" class="bouton" value="Valider">
+                    <input type="reset" id="recommencer" class="bouton" value="Recommencer">
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p class="label">© 2026 NOUR ALLAH KAMMOUN</p>
+    </footer>
+
+    <!-- Le script est placé à la fin : les éléments existent déjà -->
+    <script src="js/script.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+</html>
